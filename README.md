@@ -66,7 +66,7 @@ distribution charts into a single interactive view.
 
 ![Dashboard overview](dashboard_overview.png)
 
-Interactive hover tooltips show the exact date and magnitude of each data point:
+Interactive hover tooltips show the exact value for each data point — here, the 15:00 UTC hour has the most anomalies (21).
 
 ![Hourly anomaly distribution](dashboard_hourly.png)
 
